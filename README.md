@@ -7,7 +7,7 @@ I am a Computer Science undergraduate at IIITDM Jabalpur. I'm passionate about c
 ### What I'm up to
 * **Studying:** Exploring C++ and system internals.
 * **Building:** 
-  * A 360-degree Virtual Campus Tour using Pannellum and GIS mapping.
+  * A PipeWire Daemon for automating the audio output with personalized configurations.
 * **Solving:** Actively tackling algorithmic challenges and data structures on Codeforces (C++).
 * **Tinkering:** Linux power user. Daily driving a dual-boot Fedora setup and constantly optimizing my Hyprland environment.
 
