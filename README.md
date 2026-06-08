@@ -12,7 +12,7 @@ I am a Computer Science undergraduate at IIITDM Jabalpur. I'm passionate about c
 * **Tinkering:** Linux power user. Daily driving a dual-boot Fedora setup and constantly optimizing my Hyprland environment.
 
 ### Tech Stack & Tools
-* **Languages:** C++, JavaScript, HTML/CSS
+* **Languages:** C++, C, JavaScript, HTML/CSS
 * **Core Focus:** Data Structures & Algorithms, Object-Oriented Programming, Low-Level Systems
 * **Tools & Environment:** Git, Linux (Fedora/Ubuntu), Hyprland, Waybar
 
