@@ -17,5 +17,4 @@ I am a Computer Science undergraduate at IIITDM Jabalpur. I'm passionate about c
 * **Tools & Environment:** Git, Linux (Fedora/Ubuntu), Hyprland, Waybar
 
 ### Let's Connect
-* [LinkedIn](https://www.linkedin.com/in/anubhav-sharma-894502395/)
 * [Email Me](mailto:sharmaanubhav398@gmail.com)
