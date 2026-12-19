@@ -1,3 +1,3 @@
-# Hi there, I'm Anubhav 👋
+# Hi, I'm Anubhav 
 
 **CS Undergrad**
